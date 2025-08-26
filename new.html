@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login </title>
+    <link rel="stylesheet" href="new.css">
+    <link rel="icon" href="images/images.png">
+</head>
+<body>
+<nav class="navbar">
+   <div class="navdiv">
+   <div class="logo"><a href="#"></a><img src="images/L.png" alt="Logo"></div>
+   <ul>
+<li><a href="Home.html">Home</a></li>
+<li><a href="Courses.html">Courses</a></li>
+<button><a href="#">Apply</a></button>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+<a id="mybtn"></a>
+
+<div class="hero">
+    <div class="hero-text">
+      Great to have you take the first step in fulfilling your <br> dreams
+    </div>
+  </div>
+  <form>
+  <label>Email</label>
+  <input type="email" placeholder="email@gmail.com">
+  <div class="row">
+    <div>
+      <label>Password</label>
+      <input type="password" placeholder="Password">
+      <p class="note">Your password must be 8-20 characters long, contain letters and numbers...</p>
+    </div>
+
+    <div>
+      <label>Confirm password</label>
+      <input type="password" placeholder="Confirm password">
+      <p class="note">Same note repeated here...</p>
+    </div>
+  </div>
+
+  <label>First name</label>
+  <input type="text" placeholder="First name">
+
+  <label>Other name</label>
+  <input type="text" placeholder="Other name">
+
+  <label>Last name</label>
+  <input type="text" placeholder="Last name">
+
+  <label>Date of birth</label>
+  <input type="date" placeholder="date of birth" >
+
+
+  <label for="country">Country</label>
+  <select id="country">
+   <option>Select country</option>
+  <option>Australia</option>
+  <option>Brazil</option>
+  <option>Canada</option>
+  <option>China</option>
+  <option>France</option>
+  <option>Germany</option>
+  <option>India</option>
+  <option>Italy</option>
+  <option>Japan</option>
+  <option>Nigeria</option>
+  <option>Russia</option>
+  <option>Saudi Arabia</option>
+  <option>South Africa</option>
+  <option>South Korea</option>
+  <option>United Arab Emirates</option>
+  <option>United Kingdom</option>
+  <option>United States</option>  
+  </option>
+  </select>
+
+  <label for="state">State of origin</label>
+  <select id="state">
+    <option>Select state</option>
+    <option>Abia</option>
+  <option>Adamawa</option>
+  <option>Akwa Ibom</option>
+  <option>Anambra</option>
+  <option>Bauchi</option>
+  <option>Bayelsa</option>
+  <option>Benue</option>
+  <option>Borno</option>
+  <option>Cross River</option>
+  <option>Delta</option>
+  <option>Ebonyi</option>
+  <option>Edo</option>
+  <option>Ekiti</option>
+  <option>Enugu</option>
+  <option>Gombe</option>
+  <option>Imo</option>
+  <option>Jigawa</option>
+  <option>Kaduna</option>
+  <option>Kano</option>
+  <option>Katsina</option>
+  <option>Kebbi</option>
+  <option>Kogi</option>
+  <option>Kwara</option>
+  <option>Lagos</option>
+  <option>Nasarawa</option>
+  <option>Niger</option>
+  <option>Ogun</option>
+  <option>Ondo</option>
+  <option>Osun</option>
+  <option>Oyo</option>
+  <option>Plateau</option>
+  <option>Rivers</option>
+  <option>Sokoto</option>
+  <option>Taraba</option>
+  <option>Yobe</option>
+  <option>Zamfara</option>
+  </select>
+
+  <label for="gender">Gender</label>
+  <select id="gender">
+    <option>Select gender</option>
+    <option>Male</option>
+    <option>Female</option>
+    <!-- Male, Female, Other etc -->
+  </select>
+
+  <label for="learningMode">Mode of learning</label>
+  <select id="learningMode">
+    <option>Select preferred learning mode</option>
+    <option>Online</option>
+    <option>Physical</option>
+    <option>Hybrid</option>
+    <!-- Online, Physical, Hybrid etc -->
+  </select>
+
+  <label for="course">Select course</label>
+  <select id="course">
+    <option>Select course</option>
+    <option>Select course</option>
+  <option>Accounting</option>
+  <option>Agricultural Science</option>
+  <option>Architecture</option>
+  <option>Banking and Finance</option>
+  <option>Biochemistry</option>
+  <option>Business Administration</option>
+  <option>Chemical Engineering</option>
+  <option>Civil Engineering</option>
+  <option>Computer Engineering</option>
+  <option>Computer Science</option>
+  <option>Criminology and Security Studies</option>
+  <option>Economics</option>
+  <option>Electrical and Electronics Engineering</option>
+  <option>English and Literary Studies</option>
+  <option>Environmental Science</option>
+  <option>Estate Management</option>
+  <option>Geology</option>
+  <option>Industrial Chemistry</option>
+  <option>Information Technology</option>
+  <option>International Relations</option>
+  <option>Law</option>
+  <option>Linguistics</option>
+  <option>Mass Communication</option>
+  <option>Mechanical Engineering</option>
+  <option>Medical Laboratory Science</option>
+  <option>Medicine and Surgery</option>
+  <option>Microbiology</option>
+  <option>Nursing</option>
+  <option>Pharmacy</option>
+  <option>Political Science</option>
+    <!-- Add course options -->
+  </select>
+
+  <button type="submit">Submit</button>
+ <p id="error" style="color: red; font-weight: bold; display: none;"></p>
+</script>
+</form>
+<footer>
+  <div class="footer-column footer-contact">
+    <img src="images/quantum-academy.png" alt="Quantum Logo" class="logo" />
+    <h4>Contact</h4>
+    <p><strong>Address:</strong> Pepper Road, Hazel Grove, Stockport, Cheshire, SK7 5SA, UK.</p>
+    <p><strong>Phone:</strong> +44 2035 143305</p>
+    <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Fri</p>
+
+    <h4>Follow Us</h4>
+    <div class="social-icons">
+      <a href="#"><img src="images/face.png" alt="Facebook" /></a>
+      <a href="#"><img src="images/x.png" alt="Twitter" /></a>
+      <a href="#"><img src="images/insta.jpeg" alt="Instagram" /></a>
+      <a href="#"><img src="images/you.png" alt="YouTube" /></a>
+      <a href="#"><img src="images/pin.png" alt="Pinterest" /></a>
+    </div>
+  </div>
+
+  <div class="footer-column">
+    <h4>Study</h4>
+    <a href="#">Undergraduate</a>
+    <a href="#">Postgraduate</a>
+    <a href="#">Distance learning</a>
+    <a href="#">Two-year accelerated degrees</a>
+    <a href="#">Partnerships</a>
+  </div>
+
+  <div class="footer-column">
+    <h4>Information for</h4>
+    <a href="#">Schools and colleges</a>
+    <a href="#">Alumni</a>
+    <a href="#">Current students</a>
+    <a href="#">Current staff</a>
+  </div>
+
+  <div class="footer-column">
+    <h4>Install App</h4>
+    <a href="#">Get app on Apple store or Play store</a>
+    <div class="app-buttons">
+      <img src="images/app.jpeg" alt="App Store" />
+      <img src="images/gplay.jpeg" alt="Google Play" />
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © Learning is Fun 2025
+  </div>
+</footer>
+<a href="#mybtn" id="top-button" title="Back to top">Go to Top</a>
+</body>
+</html>
+
+

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+    <link rel="icon" href="images/imagec.png">
+</head>
+<body>
+    
+   <style>
+    .logo img{
+      width: 50px;
+      height: 50px;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1a1a1a;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .contact-info, .contact-form {
+      background-color: #2a2a2a;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      width: 300px;
+    }
+
+    .contact-info h2, .contact-form h2 {
+      margin-bottom: 20px;
+    }
+
+    .info-item {
+      margin-bottom: 15px;
+    }
+
+    .info-item span {
+      font-weight: bold;
+      color: #00d1ff;
+    }
+
+    input, textarea, button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #00d1ff;
+      color: white;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background-color: #00a9cc;
+    }
+    .navbar{
+  background-color: rgb(255, 255, 255);
+  font-family: 'Times New Roman', Times, serif;
+  padding: 15px, 15px;
+}
+.navdiv{
+   display: flex;
+    align-items: center;
+    justify-content:space-between ;
+}
+.logo a{
+    font-size: 35px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+}
+li{
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 25px;
+}
+button{
+    background-color: black;
+  
+    border-radius: 10px;
+   
+    width: 90px;
+}
+button a{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+  </style>
+</head>
+<body>
+<nav class="navbar">
+   <div class="navdiv">
+   <div class="logo"><img src="images/L.png" alt="Login"></div>
+   <ul>
+<li><a href="Home.html">Home</a></li>
+<li><a href="Courses.html">Courses</a></li>
+<button><a href="new.html">Apply</a></button>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+</nav>
+  <div class="contact-container">
+
+    <div class="contact-info">
+      <h2>Contact Us</h2>
+      <div class="info-item">
+        <span>📍 Address:</span><br>
+       Pepper Road, Hazel Grove, Stockport, Cheshire, SK7 5SA, UK.
+      </div>
+      <div class="info-item">
+        <span>📞 Phone:</span><br>
+        +44 2035 143305
+      </div>
+      <div class="info-item">
+        <span>📧 Email:</span><br>
+        learningisfun101@gmail.com
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h2>Send Message</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+  </div>
+  <a href="#mybtn" id="top-button" title="Back to top">Go to Top</a>
+</body>
+</html>
